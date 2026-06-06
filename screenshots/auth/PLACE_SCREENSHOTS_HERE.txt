@@ -1,0 +1,6 @@
+Place your auth-related screenshots here:
+- login_page.png
+- register_page.png
+- email_verification.png
+- forgot_password.png
+- first_login_change_password.png

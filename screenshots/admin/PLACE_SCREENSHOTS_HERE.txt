@@ -1,0 +1,10 @@
+Place your admin-panel screenshots here:
+- dashboard.png
+- academic_structure.png
+- departments_page.png
+- courses_page.png
+- divisions_page.png
+- rooms_page.png
+- time_slots_page.png
+- staff_management.png
+- pending_approvals.png

@@ -1,0 +1,3 @@
+Place your banner/logo assets here:
+- banner-placeholder.png   (replace with actual project banner)
+- logo.png                 (SamaySetu logo)

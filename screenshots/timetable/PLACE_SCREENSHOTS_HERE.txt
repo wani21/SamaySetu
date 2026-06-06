@@ -1,0 +1,10 @@
+Place your timetable-builder screenshots here:
+- grid_builder.png
+- add_entry_modal.png
+- edit_entry_modal.png
+- drag_drop_in_progress.png
+- lab_wizard.png
+- conflict_detection.png
+- pre_publish_validation.png
+- semester_filter.png
+- copy_timetable.png

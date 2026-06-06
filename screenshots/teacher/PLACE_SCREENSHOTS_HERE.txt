@@ -1,0 +1,5 @@
+Place your teacher-view screenshots here:
+- teacher_dashboard.png
+- timetable_view.png
+- availability_editor.png
+- profile_page.png

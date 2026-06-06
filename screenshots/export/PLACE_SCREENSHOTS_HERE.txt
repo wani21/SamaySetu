@@ -1,0 +1,4 @@
+Place your export screenshots here:
+- pdf_export.png       (PDF A4 landscape output)
+- excel_export.png     (Excel .xlsx output)
+- teacher_pdf_export.png
